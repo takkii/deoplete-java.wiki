@@ -3,7 +3,7 @@
 > use vim-plug, on Vim
 
 ```markdown
-Plug 'takkii/mikiri'
+Plug 'takkii/deoplete-java'
 Plug 'takkii/dict'
 ```
 
@@ -17,3 +17,5 @@ JAVA_TOOL_OPTIONS
 ```
 
 ※ 上記設定をするとVimのLinterで文字化けしなくなる。
+
+更新履歴: 2025/09/25🆙
