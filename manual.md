@@ -16,6 +16,10 @@ JAVA_TOOL_OPTIONS
 -Dfile.encoding=UTF8
 ```
 
-※ 上記設定をするとVimのLinterで文字化けしなくなる。
+> scoop install java/temurin17-jdk 
 
-更新履歴: 2025/09/25🆙
+※ 上記設定をするとVim/Linterで文字化けしなくなる。
+
+_oracle-jdk21ではVim/Linterは文字化けるため、vscodeを使おう!_
+
+更新履歴: 2025/09/26🆙
