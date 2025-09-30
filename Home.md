@@ -1,1 +1,1 @@
-Welcome to the mikiri [wiki](https://github.com/takkii/mikiri/wiki/manual)!
+Welcome to the deoplete-java [wiki](https://github.com/takkii/deoplete-java/wiki/manual)!
